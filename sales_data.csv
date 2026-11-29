@@ -1,0 +1,13 @@
+Date,Product,Category,Region,Units_Sold,Unit_Price,Revenue
+2026-01-05,Wireless Headphones,Electronics,North,15,120.00,1800.00
+2026-01-12,Ergonomic Chair,Furniture,South,5,250.00,1250.00
+2026-01-20,Mechanical Keyboard,Electronics,East,20,95.00,1900.00
+2026-02-03,Standing Desk,Furniture,West,4,450.00,1800.00
+2026-02-14,USB-C Hub,Accessories,North,35,40.00,1400.00
+2026-02-22,27-inch Monitor,Electronics,South,8,310.00,2480.00
+2026-03-08,Laptop Stand,Accessories,East,25,35.00,875.00
+2026-03-15,Wireless Mouse,Accessories,West,40,45.00,1800.00
+2026-03-27,Noise Cancelling Earbuds,Electronics,North,18,150.00,2700.00
+2026-04-04,Bookshelf,Furniture,East,6,180.00,1080.00
+2026-04-18,Webcam 4K,Electronics,West,12,130.00,1560.00
+2026-04-29,Desk Lamp,Accessories,South,30,30.00,900.00
